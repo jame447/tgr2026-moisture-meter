@@ -1,0 +1,4 @@
+sample,ref_pct,run1,run2,run3,run4,run5,mean_pct,sd_ns,rel_error_pct,rel_rmse_pct
+Sample 1 (Dry Coffee),6.9,6.86,6.9,6.88,6.89,6.86,6.878,0.018,0.32,0.39
+Sample 2 (Medium Coffee),11.3,11.29,11.46,11.38,11.42,11.47,11.404,0.073,0.92,1.08
+Sample 3 (Wet Coffee),14.3,14.72,14.68,14.79,14.7,14.7,14.718,0.043,2.92,2.94
